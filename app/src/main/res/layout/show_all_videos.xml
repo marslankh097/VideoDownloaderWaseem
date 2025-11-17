@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+              android:orientation="vertical"
+              android:layout_width="match_parent"
+              android:layout_height="match_parent">
+    <RelativeLayout
+            android:id="@+id/top"
+            android:background="#016BE7"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_110sdp">
+
+        <RelativeLayout
+
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/_70sdp"
+                android:paddingTop="@dimen/_30sdp">
+
+            <ImageView
+                    android:onClick="Drawer"
+                    android:padding="@dimen/_5sdp"
+                    android:layout_marginLeft="@dimen/_15sdp"
+                    android:layout_alignParentStart="true"
+                    android:src="@drawable/menu"
+                    android:layout_width="@dimen/_30sdp"
+                    android:layout_height="@dimen/_30sdp"/>
+
+            <TextView
+                    android:textStyle="bold"
+                    android:textColor="#ffffff"
+                    android:textSize="@dimen/_16sdp"
+                    android:layout_centerHorizontal="true"
+                    android:gravity="center"
+                    android:text="DOWNLOADS"
+                    android:layout_width="wrap_content"
+                    android:layout_height="@dimen/_30sdp"/>
+
+            <ImageView
+                    android:onClick="Purchase"
+                    android:padding="@dimen/_5sdp"
+                    android:layout_marginRight="@dimen/_15sdp"
+                    android:layout_alignParentEnd="true"
+                    android:src="@drawable/remove_ad"
+                    android:layout_width="@dimen/_30sdp"
+                    android:layout_height="@dimen/_30sdp"/>
+
+        </RelativeLayout>
+
+    </RelativeLayout>
+
+    <androidx.recyclerview.widget.RecyclerView
+            android:layout_below="@id/top"
+            android:layout_above="@+id/bottom"
+            android:id="@+id/Downloaded"
+            android:scrollbars="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"/>
+
+
+    <LinearLayout
+            android:layout_alignParentBottom="true"
+
+            android:id="@+id/bottom"
+            android:paddingRight="@dimen/_15sdp"
+            android:paddingLeft="@dimen/_15sdp"
+            android:orientation="vertical"
+            android:weightSum="1"
+            android:background="#016BE7"
+            android:layout_weight="0.25"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_50sdp">
+
+        <View
+                android:layout_weight="0.1"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"/>
+
+
+        <RelativeLayout
+                android:gravity="center_vertical"
+                android:layout_weight="0.5"
+                android:layout_width="match_parent"
+                android:layout_height="0dp">
+
+
+            <ImageView
+                    android:onClick="Home"
+                    android:padding="@dimen/_3sdp"
+                    android:layout_alignParentBottom="true"
+                    android:src="@drawable/home"
+                    android:layout_alignParentStart="true"
+                    android:layout_width="@dimen/_60sdp"
+                    android:layout_height="@dimen/_20sdp"/>
+
+            <ImageView
+                    android:padding="@dimen/_3sdp"
+                    android:layout_alignParentBottom="true"
+                    android:src="@drawable/video_download"
+                    android:layout_alignParentEnd="true"
+                    android:layout_width="@dimen/_60sdp"
+                    android:layout_height="@dimen/_20sdp"/>
+
+
+            <ImageView
+                    android:visibility="invisible"
+                    android:padding="@dimen/_3sdp"
+                    android:layout_alignParentBottom="true"
+                    android:src="@drawable/video_progress"
+                    android:layout_centerInParent="true"
+                    android:layout_width="@dimen/_60sdp"
+                    android:layout_height="@dimen/_20sdp"/>
+
+
+        </RelativeLayout>
+
+        <RelativeLayout
+                android:layout_weight="0.3"
+                android:layout_width="match_parent"
+                android:layout_height="0dp">
+            <TextView
+                    android:onClick="Home"
+                    android:textStyle="bold"
+                    android:gravity="center_horizontal"
+                    android:textColor="#FFFFFF"
+                    android:text="Home"
+                    android:layout_alignParentStart="true"
+                    android:layout_width="@dimen/_60sdp"
+                    android:layout_height="@dimen/_30sdp"/>
+
+            <TextView
+                    android:textStyle="bold"
+                    android:textColor="#FFFFFF"
+                    android:text="Downloads"
+                    android:layout_alignParentEnd="true"
+                    android:layout_width="@dimen/_60sdp"
+                    android:layout_height="@dimen/_30sdp"/>
+
+            <TextView
+                    android:visibility="invisible"
+                    android:textStyle="bold"
+                    android:gravity="center_horizontal"
+                    android:textColor="#FFFFFF"
+                    android:text="Progress"
+                    android:layout_centerInParent="true"
+                    android:layout_width="@dimen/_60sdp"
+                    android:layout_height="@dimen/_30sdp"/>
+
+        </RelativeLayout>
+
+    </LinearLayout>
+
+
+
+</RelativeLayout>

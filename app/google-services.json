@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "535152650285",
+    "firebase_url": "https://notifications-be5b8.firebaseio.com",
+    "project_id": "notifications-be5b8",
+    "storage_bucket": "notifications-be5b8.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:535152650285:android:2706a76684b728d306b0a4",
+        "android_client_info": {
+          "package_name": "com.mediastudio.allvideodownloader.downloadvideoshd.bestdownloader"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "535152650285-dcbhk62ijpb6n8irrlfer8hedbdgfa53.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBvT0MBiDpi_dBQ40Qif0IVAjKkzpsfywU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "535152650285-dcbhk62ijpb6n8irrlfer8hedbdgfa53.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

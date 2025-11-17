@@ -1,0 +1,159 @@
+apply plugin: 'com.android.application'
+
+apply plugin: 'kotlin-android'
+
+apply plugin: 'kotlin-android-extensions'
+
+apply plugin: 'kotlin-kapt'
+
+apply plugin: 'com.google.gms.google-services'
+
+android {
+    compileSdkVersion 29
+    buildToolsVersion "29.0.2"
+    defaultConfig {
+        multiDexEnabled true
+        applicationId "com.mediastudio.allvideodownloader.downloadvideoshd.bestdownloader"
+        minSdkVersion 16
+        targetSdkVersion 29
+        versionCode 6
+        versionName "1.0"
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+    }
+    buildTypes {
+        release {
+            shrinkResources true
+            minifyEnabled true
+            proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
+
+
+            resValue "string", "product_id", "pro_downloader"
+            resValue "string", "app_name", "All Video Downloader 2020"
+            resValue "string", "app_id", "ca-app-pub-3173168671663523~5861383306"
+            resValue "string", "banner_id", "ca-app-pub-3173168671663523/6042234759"
+            resValue "string", "banner_id_rectangular", "ca-app-pub-3173168671663523/6042234759"
+            resValue "string", "interstitial_id", "ca-app-pub-3173168671663523/1591837945"
+            resValue "string", "interstitial_id_back", "ca-app-pub-3173168671663523/6425378134"
+
+            resValue "string", "inapp_purchase", "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAoemepUrXq/oMpzXSQU55aM2RJ6e24brFnwKwIPDnU2Krq6VnHyIWqRl+uc+VIcva5TFh2xfNEBXRN6fQmus+s2fDvPe1lfDfDb+hFDfxV+Ctt/I9Sd7uWdx47jCMfFJJZZIKkVWWxrdctW15/lKU8J5rMN4c8Mfq0pDNqU99dWcFg5D0PJ3NscJzHwCymLzpc6S/GQoEEhh+SmP51w/WA+1gQnilPaEP/YxCFZjnGIsY6soN5Zj6eJpCngiVi9Y66a0bWAsa7tH+AzbGgFXgk7mp33S0UkCko3BkByezb+MM5wA/P2JPeVikFAy0yyGN58zhaU1sFUXucFr9Dt686wIDAQAB"
+
+            resValue "string", "official_facebook_native_id", "2584597444965209_2726263100798642"
+            resValue "string", "official_facebook_native_splash", "2584597444965209_2726262600798692"
+
+            resValue "string", "nativeadmob", "ca-app-pub-3173168671663523/8048562949"
+
+
+
+        }
+        debug {
+            shrinkResources false
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
+
+            resValue "string", "product_id", "android.test.purchased"
+            resValue "string", "inapp_purchase", "android.test.purchased"
+            resValue "string", "app_name", "All Video Downloader 2020 DEbug"
+            resValue "string", "app_id", "ca-app-pub-3940256099942544~3347511713"
+            resValue "string", "interstitial_id", "ca-app-pub-3940256099942544/1033173712"
+            resValue "string", "interstitial_id_back", "ca-app-pub-3940256099942544/1033173712"
+            resValue "string", "banner_id_rectangular", "ca-app-pub-3940256099942544/6300978111"
+            resValue "string", "banner_id", "ca-app-pub-3940256099942544/6300978111"
+//            IMG_16_9_APP_INSTALL#729771300830281_729771764163568
+
+            resValue "string", "official_facebook_native_id", "IMG_16_9_APP_INSTALL#2584597444965209_2726263100798642"
+            resValue "string", "official_facebook_native_splash", "IMG_16_9_APP_INSTALL#2584597444965209_2726262600798692"
+
+            resValue "string", "nativeadmob", "ca-app-pub-3940256099942544/2247696110"
+
+        }
+
+    }
+
+    compileOptions {
+        sourceCompatibility 1.8
+        targetCompatibility 1.8
+    }
+}
+
+dependencies {
+    implementation fileTree(dir: 'libs', include: ['*.jar'])
+    implementation "org.jetbrains.kotlin:kotlin-stdlib-jdk7:$kotlin_version"
+    implementation 'androidx.appcompat:appcompat:1.0.0-beta01'
+    implementation 'androidx.constraintlayout:constraintlayout:1.1.3'
+    testImplementation 'junit:junit:4.12'
+    androidTestImplementation 'androidx.test:runner:1.1.0-alpha4'
+    androidTestImplementation 'androidx.test.espresso:espresso-core:3.1.0-alpha4'
+    implementation 'com.mindorks.android:prdownloader:0.6.0'
+
+
+
+    implementation "com.squareup.retrofit2:retrofit:2.5.0"
+    implementation "com.squareup.retrofit2:converter-gson:2.5.0"
+    implementation "com.squareup.okhttp3:logging-interceptor:3.4.1"
+    implementation "com.squareup.retrofit2:converter-scalars:2.1.0"
+
+    implementation "com.squareup.retrofit2:adapter-rxjava2:2.5.0"
+
+    implementation 'androidx.recyclerview:recyclerview:1.0.0-beta01'
+
+    implementation 'com.intuit.sdp:sdp-android:1.0.6'
+
+
+    api 'com.google.dagger:dagger:2.25.2'
+    kapt 'com.google.dagger:dagger-compiler:2.25.2'
+
+
+    implementation 'com.github.bumptech.glide:glide:4.10.0'
+    kapt 'com.github.bumptech.glide:compiler:4.10.0'
+
+    implementation 'androidx.appcompat:appcompat:1.0.0'
+
+    implementation 'androidx.cardview:cardview:1.0.0'
+
+
+
+
+    implementation 'com.google.android.exoplayer:exoplayer-core:2.10.8'
+    implementation 'com.google.android.exoplayer:exoplayer-dash:2.10.8'
+    implementation 'com.google.android.exoplayer:exoplayer-ui:2.10.8'
+
+    implementation 'com.airbnb.android:lottie:3.2.2'
+
+    implementation 'androidx.appcompat:appcompat:1.1.0-alpha04'
+    implementation 'com.google.android.material:material:1.1.0-alpha06'
+
+
+    implementation 'com.daimajia.easing:library:2.0@aar'
+    implementation 'com.daimajia.androidanimations:library:2.3@aar'
+    implementation 'com.facebook.android:audience-network-sdk:5.5.0'
+    implementation 'com.google.firebase:firebase-ads:18.3.0'
+
+    implementation "androidx.multidex:multidex:2.0.1"
+    implementation 'com.airbnb.android:lottie:3.3.0'
+    implementation "com.anjlab.android.iab.v3:library:1.0.44"
+    implementation project(path: ':VideoDownloaderNotification')
+
+    implementation 'com.google.firebase:firebase-messaging:19.0.1'
+    implementation 'com.google.firebase:firebase-core:17.2.0'
+
+    implementation 'io.reactivex.rxjava2:rxjava:2.2.9'
+    implementation 'io.reactivex.rxjava2:rxandroid:2.1.1'
+
+
+//    implementation project(':videofcm')
+
+    implementation 'com.google.firebase:firebase-messaging:19.0.1'
+
+
+    implementation 'com.google.firebase:firebase-config:19.0.2'
+
+
+//    implementation 'com.mindorks.android:prdownloader:0.6.0'
+
+
+
+//    implementation 'com.google.firebase:firebase-analytics:17.2.1'
+
+
+}
+

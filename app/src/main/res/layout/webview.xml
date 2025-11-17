@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+
+    <RelativeLayout
+            android:id="@+id/top"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_50sdp"
+            android:background="#016BE7">
+
+        <RelativeLayout
+
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/_70sdp"
+                android:paddingTop="@dimen/_15sdp">
+
+            <ImageView
+                    android:layout_width="@dimen/_30sdp"
+                    android:layout_height="@dimen/_30sdp"
+                    android:layout_alignParentStart="true"
+                    android:layout_marginLeft="@dimen/_15sdp"
+                    android:onClick="Drawer"
+                    android:padding="@dimen/_5sdp"
+                    android:src="@drawable/menu" />
+
+            <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="@dimen/_30sdp"
+                    android:layout_centerHorizontal="true"
+                    android:gravity="center"
+                    android:text="VIDEO DOWNLOADER"
+                    android:textColor="#ffffff"
+                    android:textSize="@dimen/_16sdp"
+                    android:textStyle="bold" />
+
+            <ImageView
+                    android:onClick="Purchase"
+                    android:layout_width="@dimen/_30sdp"
+                    android:layout_height="@dimen/_30sdp"
+                    android:layout_alignParentEnd="true"
+                    android:layout_marginRight="@dimen/_15sdp"
+                    android:padding="@dimen/_5sdp"
+                    android:src="@drawable/remove_ad" />
+
+        </RelativeLayout>
+
+    </RelativeLayout>
+
+
+
+
+
+    <androidx.swiperefreshlayout.widget.SwipeRefreshLayout
+            android:layout_above="@+id/bottom"
+            android:layout_below="@id/top"
+            android:id="@+id/pullToRefresh"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+
+
+
+
+    <WebView
+
+            android:id="@+id/playerr"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_above="@+id/bottom"
+            android:layout_below="@id/top"
+            android:background="#000000"
+            android:text="Hello World!" />
+
+
+
+    </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+
+
+
+    <com.airbnb.lottie.LottieAnimationView
+            android:id="@+id/loading"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_60sdp"
+            android:layout_centerInParent="true"
+            app:lottie_autoPlay="true"
+            app:lottie_fileName="loader.json"
+            app:lottie_loop="true" />
+
+    <ImageView
+            android:id="@+id/download"
+            android:layout_width="@dimen/_50sdp"
+            android:layout_height="@dimen/_50sdp"
+
+            android:layout_above="@+id/bottom"
+            android:layout_alignParentRight="true"
+            android:layout_marginRight="@dimen/_25sdp"
+            android:layout_marginBottom="@dimen/_25sdp"
+            android:src="@drawable/download_icon"
+            android:visibility="gone"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+
+            />
+
+
+    <LinearLayout
+            android:id="@+id/bottom"
+
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_50sdp"
+            android:layout_alignParentBottom="true"
+            android:layout_weight="0.25"
+            android:background="#016BE7"
+            android:orientation="vertical"
+            android:paddingLeft="@dimen/_15sdp"
+            android:paddingRight="@dimen/_15sdp"
+            android:weightSum="1">
+
+        <View
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="0.1" />
+
+
+        <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="0.5"
+                android:gravity="center_vertical">
+
+
+            <ImageView
+                    android:layout_width="@dimen/_60sdp"
+                    android:layout_height="@dimen/_20sdp"
+                    android:layout_alignParentStart="true"
+                    android:layout_alignParentBottom="true"
+                    android:onClick="Home"
+                    android:padding="@dimen/_3sdp"
+                    android:src="@drawable/home" />
+
+            <ImageView
+                    android:layout_width="@dimen/_60sdp"
+                    android:layout_height="@dimen/_20sdp"
+                    android:layout_alignParentEnd="true"
+                    android:layout_alignParentBottom="true"
+                    android:onClick="All"
+                    android:padding="@dimen/_3sdp"
+                    android:src="@drawable/video_download" />
+
+
+            <ImageView
+                    android:layout_width="@dimen/_60sdp"
+                    android:layout_height="@dimen/_20sdp"
+                    android:layout_alignParentBottom="true"
+                    android:layout_centerInParent="true"
+                    android:padding="@dimen/_3sdp"
+                    android:src="@drawable/video_progress"
+                    android:visibility="invisible" />
+
+
+        </RelativeLayout>
+
+        <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="0.3">
+
+            <TextView
+                    android:layout_width="@dimen/_60sdp"
+                    android:layout_height="@dimen/_30sdp"
+                    android:layout_alignParentStart="true"
+                    android:gravity="center_horizontal"
+                    android:onClick="Home"
+                    android:text="Home"
+                    android:textColor="#FFFFFF"
+                    android:textStyle="bold" />
+
+            <TextView
+                    android:layout_width="@dimen/_60sdp"
+                    android:layout_height="@dimen/_30sdp"
+                    android:layout_alignParentEnd="true"
+                    android:onClick="All"
+                    android:text="Downloads"
+                    android:textColor="#FFFFFF"
+                    android:textStyle="bold" />
+
+            <TextView
+                    android:layout_width="@dimen/_60sdp"
+                    android:layout_height="@dimen/_30sdp"
+                    android:layout_centerInParent="true"
+                    android:gravity="center_horizontal"
+                    android:text="Progress"
+                    android:textColor="#FFFFFF"
+                    android:textStyle="bold"
+                    android:visibility="invisible" />
+
+        </RelativeLayout>
+
+    </LinearLayout>
+
+
+</RelativeLayout>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<defaultsMap>
+
+    <entry>
+        <key>Facebook_Native_Downloader</key>
+        <value>2584597444965209_2726263100798642</value>
+    </entry>
+
+
+    <entry>
+        <key>Facebook_Native_Downloader_Splash</key>
+        <value>2584597444965209_2726262600798692</value>
+    </entry>
+
+    <entry>
+        <key>Native_Priority_Downloader_Splash</key>
+        <value>true</value>
+    </entry>
+
+</defaultsMap>

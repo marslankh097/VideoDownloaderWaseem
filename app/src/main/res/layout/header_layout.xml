@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<RelativeLayout
+        xmlns:android="http://schemas.android.com/apk/res/android"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+    <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_200sdp"
+            android:background="#016BE7"
+    />
+
+    <ImageView
+            android:id="@+id/image"
+            android:layout_centerInParent="true"
+            android:src="@drawable/drawer_icon"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_100sdp"
+
+            android:gravity="center"
+    />
+
+    <TextView
+
+            android:textSize="@dimen/_18sdp"
+            android:layout_marginTop="@dimen/_55sdp"
+            android:textStyle="bold"
+            android:text="Video Downloader"
+            android:layout_below="@+id/image"
+            android:textColor="#ffffff"
+            android:gravity="center"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+</RelativeLayout>
